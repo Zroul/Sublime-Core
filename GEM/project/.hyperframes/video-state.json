@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "historyId": "0704142c-19a9-4638-a134-51c3b1f34872",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/audio/sfx/ack.mp3": {
+      "hash": "6247b97b6e1614ca16325d28ad0d82dd6aee58cf73f68aca6f4f24205a228708",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\62\\6247b97b6e1614ca16325d28ad0d82dd6aee58cf73f68aca6f4f24205a228708"
+    },
+    "assets/audio/sfx/anime-ahh.mp3": {
+      "hash": "059c7e7e8812edf5bb938b0c627327f57ee14e115dcbfac4548a4f769c4d715c",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\05\\059c7e7e8812edf5bb938b0c627327f57ee14e115dcbfac4548a4f769c4d715c"
+    },
+    "assets/audio/sfx/anime-wow-sound-effect.mp3": {
+      "hash": "5118c619f0ab62e181f32d9eacd490441b49aaa7bb8e1be1b6b51e7a3c25debc",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\51\\5118c619f0ab62e181f32d9eacd490441b49aaa7bb8e1be1b6b51e7a3c25debc"
+    },
+    "assets/audio/sfx/camera-flash-sound-effect.mp3": {
+      "hash": "58f18e86e44bfeff7f980abbb29e1050edc4b66f0c3dbda376b224b772ff0b20",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\58\\58f18e86e44bfeff7f980abbb29e1050edc4b66f0c3dbda376b224b772ff0b20"
+    },
+    "assets/audio/sfx/capcut-explosion-sound.mp3": {
+      "hash": "59cf38abafb49dfb95b4a3262bac34845e58064c28934db84fb5218614b3417f",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\59\\59cf38abafb49dfb95b4a3262bac34845e58064c28934db84fb5218614b3417f"
+    },
+    "assets/audio/sfx/ding-sound-effect_2.mp3": {
+      "hash": "bf9c08a6b942f6c875b07e35de5ebbc3a009c7567a0e9d1a69ff79c0c79e9e81",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\bf\\bf9c08a6b942f6c875b07e35de5ebbc3a009c7567a0e9d1a69ff79c0c79e9e81"
+    },
+    "assets/audio/sfx/discord-notification.mp3": {
+      "hash": "8f4d3150992cf86049b5a7beca5d0e9343b78e8dd9243f6dbe4d03a310ffaee1",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\8f\\8f4d3150992cf86049b5a7beca5d0e9343b78e8dd9243f6dbe4d03a310ffaee1"
+    },
+    "assets/audio/sfx/enrique.mp3": {
+      "hash": "f849a02180c7fa3cde257eaac22ad250f4ce3f8fff270e42e2c7ae629e0bf80e",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\f8\\f849a02180c7fa3cde257eaac22ad250f4ce3f8fff270e42e2c7ae629e0bf80e"
+    },
+    "assets/audio/sfx/fahhhhhhhhh_KSB1Rm5.mp3": {
+      "hash": "a8450ff36c840cc806989c535f2a355eef3e699331045c3125ab0f3ed31d8087",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\a8\\a8450ff36c840cc806989c535f2a355eef3e699331045c3125ab0f3ed31d8087"
+    },
+    "assets/audio/sfx/fart-with-reverb.mp3": {
+      "hash": "99180785e8781d5210f64eb96871500db9210aeb5e132bbabf70da41ab7ee853",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\99\\99180785e8781d5210f64eb96871500db9210aeb5e132bbabf70da41ab7ee853"
+    },
+    "assets/audio/sfx/gei-xiao-guo-yin.mp3": {
+      "hash": "7b7e1d03ae0552c610424656c3f9d45e505277613eb32987232da0c3aeb6d6ff",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\7b\\7b7e1d03ae0552c610424656c3f9d45e505277613eb32987232da0c3aeb6d6ff"
+    },
+    "assets/audio/sfx/gunshot-meme.mp3": {
+      "hash": "e82741590d9e10cf0e7bb497efff0b10013c5b31c0a21b38bf0f574e39b31504",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\e8\\e82741590d9e10cf0e7bb497efff0b10013c5b31c0a21b38bf0f574e39b31504"
+    },
+    "assets/audio/sfx/horrormememusic.mp3": {
+      "hash": "39c3da76da42303c267ff774ae94ce4a9e0f3f45d2587594e56e315ffba317b7",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\39\\39c3da76da42303c267ff774ae94ce4a9e0f3f45d2587594e56e315ffba317b7"
+    },
+    "assets/audio/sfx/huh-cat-meme.mp3": {
+      "hash": "f260f5ec4a2f9931556eb05ce61b4c49f0b6bf950a0cb9df5034c421947dfaba",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\f2\\f260f5ec4a2f9931556eb05ce61b4c49f0b6bf950a0cb9df5034c421947dfaba"
+    },
+    "assets/audio/sfx/kids-saying-yay-sound-effect_3.mp3": {
+      "hash": "3029aafb117205e93b3a59b57a167b79ab0e58a062e6dd97170893fb7e97eb0b",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\30\\3029aafb117205e93b3a59b57a167b79ab0e58a062e6dd97170893fb7e97eb0b"
+    },
+    "assets/audio/sfx/lego-die.mp3": {
+      "hash": "52863c02902e2666c7c88beb24551b1e05f3a86c7fcb8b9c493d277a29f3c23a",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\52\\52863c02902e2666c7c88beb24551b1e05f3a86c7fcb8b9c493d277a29f3c23a"
+    },
+    "assets/audio/sfx/metal-gear-alert-sound-effect_XKoHReZ.mp3": {
+      "hash": "a9b37689bb2c58ea06f0b8396759c7e3b0a966fc8960d0a2f92667e5af57b941",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\a9\\a9b37689bb2c58ea06f0b8396759c7e3b0a966fc8960d0a2f92667e5af57b941"
+    },
+    "assets/audio/sfx/minecraft_click.mp3": {
+      "hash": "974bbbbf4b9de2ef3097b80e15b07bbf795145219cc5abca4aa7a04f6dd2bc7b",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\97\\974bbbbf4b9de2ef3097b80e15b07bbf795145219cc5abca4aa7a04f6dd2bc7b"
+    },
+    "assets/audio/sfx/mouse-click-meme-sound-effect.mp3": {
+      "hash": "9df139575470fe52f3115f758a42b2aec8b21ac251cb6bc4b611bbcd007df79b",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\9d\\9df139575470fe52f3115f758a42b2aec8b21ac251cb6bc4b611bbcd007df79b"
+    },
+    "assets/audio/sfx/mouse-click-sound.mp3": {
+      "hash": "a6611f1ac611642964ce62e51f14037007d5c137e9e4bb1c41d73b97c749e10c",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\a6\\a6611f1ac611642964ce62e51f14037007d5c137e9e4bb1c41d73b97c749e10c"
+    },
+    "assets/audio/sfx/oh-my-god-bro-oh-hell-nah-man.mp3": {
+      "hash": "cb6b3179d9964d200929b8733a57a972a7c7b1a64dfd8b16e8e691e8c205b238",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\cb\\cb6b3179d9964d200929b8733a57a972a7c7b1a64dfd8b16e8e691e8c205b238"
+    },
+    "assets/audio/sfx/original-fah.mp3": {
+      "hash": "c82b97442db26c56d783c8dc30c320084b56352fe49bac2c1743f111acc8c48e",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\c8\\c82b97442db26c56d783c8dc30c320084b56352fe49bac2c1743f111acc8c48e"
+    },
+    "assets/audio/sfx/pop_7e9Is8L.mp3": {
+      "hash": "6d0369350e1e0d5c5c1bb5e487df5d10b36d9d2d142b68b3fa9572f7acccb0ec",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\6d\\6d0369350e1e0d5c5c1bb5e487df5d10b36d9d2d142b68b3fa9572f7acccb0ec"
+    },
+    "assets/audio/sfx/rizz-sound-effect.mp3": {
+      "hash": "dbbde7a7920b680ab42a6b8cab49dbd59e24841878bb622fb889669f9fae286f",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\db\\dbbde7a7920b680ab42a6b8cab49dbd59e24841878bb622fb889669f9fae286f"
+    },
+    "assets/audio/sfx/taco-bell-boosted.mp3": {
+      "hash": "e403f313cf8f7e2c89bebd220b3a534b483818d4edb04488b8c4022d3667690a",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\e4\\e403f313cf8f7e2c89bebd220b3a534b483818d4edb04488b8c4022d3667690a"
+    },
+    "assets/audio/sfx/tmp_7901-951678082.mp3": {
+      "hash": "46fcd18a23525b100878ea4b83ecc2aa25c9b51be95c8148146d4f22caa2de43",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\46\\46fcd18a23525b100878ea4b83ecc2aa25c9b51be95c8148146d4f22caa2de43"
+    },
+    "assets/audio/sfx/tuco-get-out.mp3": {
+      "hash": "6142bc0b94a0e62519feae5faf2f4a73a082da289b92e20dfb800f1610823b93",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\61\\6142bc0b94a0e62519feae5faf2f4a73a082da289b92e20dfb800f1610823b93"
+    },
+    "assets/audio/sfx/undertakers-bell_2UwFCIe.mp3": {
+      "hash": "1c45d5f18fa52ede20d3f44ea1ea87f61e517b2c8dfb69794d1e5799ec7ebb16",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\1c\\1c45d5f18fa52ede20d3f44ea1ea87f61e517b2c8dfb69794d1e5799ec7ebb16"
+    },
+    "assets/audio/sfx/vine-boom.mp3": {
+      "hash": "c4dadbc0b9cd21b1313ec11845a00d9401bc208ae0f59f54a0282b8cb89d56c2",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\c4\\c4dadbc0b9cd21b1313ec11845a00d9401bc208ae0f59f54a0282b8cb89d56c2"
+    },
+    "assets/audio/sfx/windows-xp-critical-error-full-version.mp3": {
+      "hash": "b3bfcf0ddc0afc60343cc0b40a975f2b346c3b7ff3592e82a10c5335d809fafb",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\b3\\b3bfcf0ddc0afc60343cc0b40a975f2b346c3b7ff3592e82a10c5335d809fafb"
+    },
+    "assets/audio/sfx/wrong-answer-sound-effect.mp3": {
+      "hash": "d8655fbee9621edd59a7c05a76ea738a728d73eb177f0d2bfe8b2680792c1abc",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\d8\\d8655fbee9621edd59a7c05a76ea738a728d73eb177f0d2bfe8b2680792c1abc"
+    },
+    "assets/audio/sfx/zvuk-fotoapparata.mp3": {
+      "hash": "836f5e0cc45cdfb1f01f31feb3aadf5e834ac15dec44ab2dd9004ebcd7d7da8c",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\83\\836f5e0cc45cdfb1f01f31feb3aadf5e834ac15dec44ab2dd9004ebcd7d7da8c"
+    },
+    "assets/episode/overlays/interstellar.jpg": {
+      "hash": "1ca3fa5762b3ab0a83e058459924ef49c966a87fd178999f9673b8106677bf5c",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\1c\\1ca3fa5762b3ab0a83e058459924ef49c966a87fd178999f9673b8106677bf5c"
+    },
+    "assets/episode/overlays/record.jpg": {
+      "hash": "51038ad8fb765ed6145f222ca8b01400365f50e5c3415f3618d404e5bdd10af9",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\51\\51038ad8fb765ed6145f222ca8b01400365f50e5c3415f3618d404e5bdd10af9"
+    },
+    "assets/episode/transcript.json": {
+      "hash": "bdf66fc6f2dcc689bc8e0f0ac23fa14810adcd9aab524dfc8bd90f52c6dd008d",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\bd\\bdf66fc6f2dcc689bc8e0f0ac23fa14810adcd9aab524dfc8bd90f52c6dd008d"
+    },
+    "assets/episode/voiceover.mp3": {
+      "hash": "f90a0bfe4d6bf20041c8f2e0019038798fee67c7ae6f23fcfabf8cc76f473a2e",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\f9\\f90a0bfe4d6bf20041c8f2e0019038798fee67c7ae6f23fcfabf8cc76f473a2e"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\3d\\3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "index.html": {
+      "hash": "a322c8fce396107671272c8130456fec0d3befffa615b2e5e77dbfcecbc97a57",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\a3\\a322c8fce396107671272c8130456fec0d3befffa615b2e5e77dbfcecbc97a57"
+    },
+    "assets/audio/music/background--1.mp4": {
+      "hash": "6743d45c1058dd1f052f0a9b0b306f728c74177d31cd1f4595022d46f29ad4d4",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\67\\6743d45c1058dd1f052f0a9b0b306f728c74177d31cd1f4595022d46f29ad4d4"
+    },
+    "assets/audio/music/background.mp3": {
+      "hash": "f6e2566551e76e1cf98a930699729a4b09ab708bf2a9e623dca6294e123222d7",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\f6\\f6e2566551e76e1cf98a930699729a4b09ab708bf2a9e623dca6294e123222d7"
+    },
+    "assets/shared/obby-loop.mp4": {
+      "hash": "f01e685e47810ebe0ea042a01548bbcb9fb7f0c74ef1b62435ea908c841d27ec",
+      "content": "C:\\Users\\ZR\\.cache\\hyperframes\\history\\0704142c-19a9-4638-a134-51c3b1f34872\\blobs\\f0\\f01e685e47810ebe0ea042a01548bbcb9fb7f0c74ef1b62435ea908c841d27ec"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "22dadc6e-6fd5-401a-b879-8b96cfe2d549",
+      "completedAt": 1798797600676,
+      "output": "C:\\BUILD\\GEN\\roblox-shorts-merged\\out-ep-001.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

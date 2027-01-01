@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1" />
+  <title>ep-001-voyager</title>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; font-family: system-ui, -apple-system, sans-serif; }
+    #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    #bg-video { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; z-index: 1; }
+    .overlay-card { position: absolute; left: 50%; top: 50%; width: 780px; max-height: 760px; object-fit: cover; border-radius: 24px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65); transform: translate(-50%, -50%) scale(0.8); opacity: 0; }
+    .caption-line { position: absolute; left: 50%; bottom: 160px; transform: translateX(-50%); width: 920px; text-align: center; font-size: 56px; font-weight: 800; line-height: 1.15; color: #fff; text-shadow: 0 4px 18px rgba(0, 0, 0, 0.92); opacity: 0; }
+    .caption-line.is-embed { font-size: 72px; color: #ffd43b; }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="28">
+    <video id="bg-video" class="clip" src="assets/shared/obby-loop.mp4" data-start="0" data-duration="28" data-track-index="0" muted playsinline></video>
+    <audio id="vo-audio" src="assets/episode/voiceover.mp3" data-start="0" data-duration="24.91" data-volume="1"></audio>
+    <audio id="bgm-track" src="assets/audio/music/background.mp3" data-start="0" data-duration="28" data-volume="0.22"></audio>
+    
+    <div id="overlays-layer" data-track-kind="graphics">
+      <div id="ov-record-clip" class="clip" data-start="3.5" data-duration="7.5" data-track-index="1" style="z-index:2;">
+        <img id="ov-record" class="overlay-card" data-start="3.5" data-end="11.00" src="assets/episode/overlays/record.jpg" alt="ov-record" />
+      </div>
+      <div id="ov-space-clip" class="clip" data-start="14.5" data-duration="8.5" data-track-index="1" style="z-index:2;">
+        <img id="ov-space" class="overlay-card" data-start="14.5" data-end="23.00" src="assets/episode/overlays/interstellar.jpg" alt="ov-space" />
+      </div>
+    </div>
+    <div id="captions-host" data-track-kind="captions">
+      <div id="cue-0" class="clip caption-line" data-start="0.10" data-duration="5.77" data-track-index="2" style="z-index:3;">In 1977, NASA launched Voyager 1 carrying something unusual: a golden record.</div>
+      <div id="cue-1" class="clip caption-line is-embed" data-start="5.82" data-duration="5.60" data-track-index="2" style="z-index:3;">It contains sounds, music, and images chosen to introduce Earth to anyone who might discover it.</div>
+      <div id="cue-2" class="clip caption-line" data-start="11.42" data-duration="3.94" data-track-index="2" style="z-index:3;">Decades later, Voyager 1 has entered interstellar space.</div>
+      <div id="cue-3" class="clip caption-line" data-start="15.36" data-duration="5.00" data-track-index="2" style="z-index:3;">It is now billions of miles from home, yet its faint radio signal still reaches Earth.</div>
+      <div id="cue-4" class="clip caption-line" data-start="20.36" data-duration="4.50" data-track-index="2" style="z-index:3;">A message from our planet, travelling farther than almost anything we&#39;ve ever built.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#bgm-track", { volume: 0 }, { volume: 0.08, duration: 0.25, ease: "power1.inOut" }, 0);
+      tl.to("#bgm-track", { volume: 0.22, duration: 0.4, ease: "power1.inOut" }, 25.06);
+      tl.fromTo("#bgm-track", { volume: 0.22 }, { volume: 0, duration: 2, ease: "power1.inOut" }, 26);
+      tl.fromTo("#ov-record", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.5)" }, 3.5)
+        .to("#ov-record", { opacity: 0, duration: 0.2, ease: "power2.in" }, 10.80);
+      tl.fromTo("#ov-space", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.5)" }, 14.5)
+        .to("#ov-space", { opacity: 0, duration: 0.2, ease: "power2.in" }, 22.80);
+      tl.fromTo("#cue-0", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 0.10)
+        .to("#cue-0", { opacity: 0, duration: 0.06 }, 5.81);
+      tl.fromTo("#cue-1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 5.82)
+        .to("#cue-1", { opacity: 0, duration: 0.06 }, 11.36);
+      tl.fromTo("#cue-2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 11.42)
+        .to("#cue-2", { opacity: 0, duration: 0.06 }, 15.30);
+      tl.fromTo("#cue-3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 15.36)
+        .to("#cue-3", { opacity: 0, duration: 0.06 }, 20.30);
+      tl.fromTo("#cue-4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 20.36)
+        .to("#cue-4", { opacity: 0, duration: 0.06 }, 24.80);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["root"] = tl;
+    })();
+  </script>
+</body>
+</html>

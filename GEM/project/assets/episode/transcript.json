@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.1,
+    "end": 5.871,
+    "text": "In 1977, NASA launched Voyager 1 carrying something unusual: a golden record.",
+    "mode": "rail"
+  },
+  {
+    "start": 5.821,
+    "end": 11.423,
+    "text": "It contains sounds, music, and images chosen to introduce Earth to anyone who might discover it.",
+    "mode": "embed"
+  },
+  {
+    "start": 11.423,
+    "end": 15.358,
+    "text": "Decades later, Voyager 1 has entered interstellar space.",
+    "mode": "rail"
+  },
+  {
+    "start": 15.358,
+    "end": 20.358,
+    "text": "It is now billions of miles from home, yet its faint radio signal still reaches Earth.",
+    "mode": "rail"
+  },
+  {
+    "start": 20.358,
+    "end": 24.861,
+    "text": "A message from our planet, travelling farther than almost anything we've ever built.",
+    "mode": "rail"
+  }
+]

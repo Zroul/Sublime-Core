@@ -1,0 +1,43 @@
+{
+  "episodeId": "ep-001-voyager",
+  "durationSec": 28,
+  "durationToleranceSec": 5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tts": {
+    "provider": "edge-tts",
+    "voice": "en-US-GuyNeural",
+    "rate": "+8%"
+  },
+  "narration": {
+    "text": "In 1977, NASA launched Voyager 1 carrying something unusual: a golden record. It contains sounds, music, and images chosen to introduce Earth to anyone who might discover it. Decades later, Voyager 1 has entered interstellar space. It is now billions of miles from home, yet its faint radio signal still reaches Earth. A message from our planet, travelling farther than almost anything we've ever built.",
+    "start": 0,
+    "volume": 1.0
+  },
+  "shared": {
+    "gameplay": "assets/shared/obby-loop.mp4"
+  },
+  "music": {
+    "file": "background.mp3",
+    "volume": 0.22,
+    "duckVolume": 0.08,
+    "fadeInSec": 1.5,
+    "fadeOutSec": 2.0
+  },
+  "overlays": [
+    {
+      "id": "ov-record",
+      "file": "record.jpg",
+      "start": 3.5,
+      "duration": 7.5
+    },
+    {
+      "id": "ov-space",
+      "file": "interstellar.jpg",
+      "start": 14.5,
+      "duration": 8.5
+    }
+  ],
+  "sfx": []
+}

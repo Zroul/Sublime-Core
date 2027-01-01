@@ -1,0 +1,21 @@
+{
+  "name": "roblox-shorts-mvp",
+  "version": "0.4.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-episode.mjs episodes/ep-001-voyager/manifest.json",
+    "doctor": "npx hyperframes doctor --json",
+    "lint": "npx hyperframes lint",
+    "check": "npx hyperframes check --json",
+    "snapshot": "npx hyperframes snapshot --at 0,4,10,16,24",
+    "preview": "npx hyperframes preview --background",
+    "render": "npx hyperframes render --quality delivery -o out-ep-001.mp4"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "hyperframes": "0.10.57"
+  }
+}

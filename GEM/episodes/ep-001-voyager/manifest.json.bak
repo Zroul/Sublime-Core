@@ -1,0 +1,42 @@
+{
+  "episodeId": "ep-001-voyager",
+  "durationSec": 28,
+  "durationToleranceSec": 5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tts": {
+    "provider": "edge-tts",
+    "voice": "en-US-GuyNeural",
+    "rate": "+8%"
+  },
+  "narration": {
+    "text": "In 1977 NASA launched Voyager 1 carrying a golden record. Over twenty-two billion kilometers away, it still sends faint signals back to Earth.",
+    "start": 0,
+    "volume": 1.0
+  },
+  "shared": {
+    "gameplay": "assets/shared/obby-loop.mp4"
+  },
+  "music": {
+    "volume": 0.22,
+    "duckVolume": 0.08,
+    "fadeInSec": 1.5,
+    "fadeOutSec": 2.0
+  },
+  "overlays": [
+    {
+      "id": "ov-record",
+      "file": "record.png",
+      "start": 3.5,
+      "duration": 7.5
+    },
+    {
+      "id": "ov-space",
+      "file": "interstellar.png",
+      "start": 14.5,
+      "duration": 8.5
+    }
+  ],
+  "sfx": []
+}
